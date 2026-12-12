@@ -1,0 +1,635 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SOUL-2013 3D Animated Contribution Skyline">
+  <defs>
+    <linearGradient id="c3dBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020611"/>
+      <stop offset="50%" stop-color="#06112B"/>
+      <stop offset="100%" stop-color="#0A1A3E"/>
+    </linearGradient>
+    <radialGradient id="c3dGlow" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#1E6BFF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#020611" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="c3dGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E3A8A" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="408" rx="16" fill="url(#c3dBg)" stroke="#1E40AF" stroke-width="1.5"/>
+  <rect x="6" y="6" width="1188" height="408" rx="16" fill="url(#c3dGrid)"/>
+  <ellipse cx="600" cy="245" rx="430" ry="150" fill="url(#c3dGlow)"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" letter-spacing="1.5">
+    3D CONTRIBUTION SKYLINE // ANIMATED COMMIT MATRIX
+  </text>
+  <text x="1164" y="44" text-anchor="end" fill="#7DD3FC" font-family="'JetBrains Mono', monospace" font-size="12">
+    USER: @SOUL-2013
+  </text>
+
+  <!-- Isometric Base Platform -->
+  <polygon points="600,115 920,275 600,385 280,275" fill="#040C20" fill-opacity="0.8" stroke="#1E6BFF" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- 3D Animated Bars -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
+    <polygon points="505.6,145.2 520.0,152.4 520.0,164.4 505.6,157.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,152.4 534.4,145.2 534.4,157.2 520.0,164.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,138.0 534.4,145.2 520.0,152.4 505.6,145.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="0.22s" repeatCount="indefinite"/>
+    <polygon points="485.6,99.2 500.0,106.4 500.0,174.4 485.6,167.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,106.4 514.4,99.2 514.4,167.2 500.0,174.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,92.0 514.4,99.2 500.0,106.4 485.6,99.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.16s" repeatCount="indefinite"/>
+    <polygon points="525.6,141.2 540.0,148.4 540.0,174.4 525.6,167.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,148.4 554.4,141.2 554.4,167.2 540.0,174.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,134.0 554.4,141.2 540.0,148.4 525.6,141.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="0.44s" repeatCount="indefinite"/>
+    <polygon points="465.6,123.2 480.0,130.4 480.0,184.4 465.6,177.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,130.4 494.4,123.2 494.4,177.2 480.0,184.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,116.0 494.4,123.2 480.0,130.4 465.6,123.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.38s" repeatCount="indefinite"/>
+    <polygon points="505.6,151.2 520.0,158.4 520.0,184.4 505.6,177.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,158.4 534.4,151.2 534.4,177.2 520.0,184.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,144.0 534.4,151.2 520.0,158.4 505.6,151.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="0.32s" repeatCount="indefinite"/>
+    <polygon points="545.6,165.2 560.0,172.4 560.0,184.4 545.6,177.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,172.4 574.4,165.2 574.4,177.2 560.0,184.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,158.0 574.4,165.2 560.0,172.4 545.6,165.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="0.66s" repeatCount="indefinite"/>
+    <polygon points="445.6,175.2 460.0,182.4 460.0,194.4 445.6,187.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,182.4 474.4,175.2 474.4,187.2 460.0,194.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,168.0 474.4,175.2 460.0,182.4 445.6,175.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="0.60s" repeatCount="indefinite"/>
+    <polygon points="485.6,147.2 500.0,154.4 500.0,194.4 485.6,187.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,154.4 514.4,147.2 514.4,187.2 500.0,194.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,140.0 514.4,147.2 500.0,154.4 485.6,147.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="0.54s" repeatCount="indefinite"/>
+    <polygon points="525.6,119.2 540.0,126.4 540.0,194.4 525.6,187.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,126.4 554.4,119.2 554.4,187.2 540.0,194.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,112.0 554.4,119.2 540.0,126.4 525.6,119.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="0.48s" repeatCount="indefinite"/>
+    <polygon points="565.6,119.2 580.0,126.4 580.0,194.4 565.6,187.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,126.4 594.4,119.2 594.4,187.2 580.0,194.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,112.0 594.4,119.2 580.0,126.4 565.6,119.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="0.88s" repeatCount="indefinite"/>
+    <polygon points="425.6,185.2 440.0,192.4 440.0,204.4 425.6,197.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,192.4 454.4,185.2 454.4,197.2 440.0,204.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,178.0 454.4,185.2 440.0,192.4 425.6,185.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="0.82s" repeatCount="indefinite"/>
+    <polygon points="465.6,157.2 480.0,164.4 480.0,204.4 465.6,197.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,164.4 494.4,157.2 494.4,197.2 480.0,204.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,150.0 494.4,157.2 480.0,164.4 465.6,157.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="0.76s" repeatCount="indefinite"/>
+    <polygon points="505.6,157.2 520.0,164.4 520.0,204.4 505.6,197.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,164.4 534.4,157.2 534.4,197.2 520.0,204.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,150.0 534.4,157.2 520.0,164.4 505.6,157.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.70s" repeatCount="indefinite"/>
+    <polygon points="545.6,171.2 560.0,178.4 560.0,204.4 545.6,197.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,178.4 574.4,171.2 574.4,197.2 560.0,204.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,164.0 574.4,171.2 560.0,178.4 545.6,171.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.64s" repeatCount="indefinite"/>
+    <polygon points="585.6,171.2 600.0,178.4 600.0,204.4 585.6,197.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,178.4 614.4,171.2 614.4,197.2 600.0,204.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,164.0 614.4,171.2 600.0,178.4 585.6,171.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.10s" repeatCount="indefinite"/>
+    <polygon points="405.6,167.2 420.0,174.4 420.0,214.4 405.6,207.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="420.0,174.4 434.4,167.2 434.4,207.2 420.0,214.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="420.0,160.0 434.4,167.2 420.0,174.4 405.6,167.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.04s" repeatCount="indefinite"/>
+    <polygon points="445.6,139.2 460.0,146.4 460.0,214.4 445.6,207.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,146.4 474.4,139.2 474.4,207.2 460.0,214.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,132.0 474.4,139.2 460.0,146.4 445.6,139.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.98s" repeatCount="indefinite"/>
+    <polygon points="485.6,181.2 500.0,188.4 500.0,214.4 485.6,207.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,188.4 514.4,181.2 514.4,207.2 500.0,214.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,174.0 514.4,181.2 500.0,188.4 485.6,181.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="0.92s" repeatCount="indefinite"/>
+    <polygon points="525.6,181.2 540.0,188.4 540.0,214.4 525.6,207.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,188.4 554.4,181.2 554.4,207.2 540.0,214.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,174.0 554.4,181.2 540.0,188.4 525.6,181.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="0.86s" repeatCount="indefinite"/>
+    <polygon points="565.6,153.2 580.0,160.4 580.0,214.4 565.6,207.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,160.4 594.4,153.2 594.4,207.2 580.0,214.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,146.0 594.4,153.2 580.0,160.4 565.6,153.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="0.80s" repeatCount="indefinite"/>
+    <polygon points="605.6,195.2 620.0,202.4 620.0,214.4 605.6,207.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,202.4 634.4,195.2 634.4,207.2 620.0,214.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,188.0 634.4,195.2 620.0,202.4 605.6,195.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.32s" repeatCount="indefinite"/>
+    <polygon points="385.6,191.2 400.0,198.4 400.0,224.4 385.6,217.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="400.0,198.4 414.4,191.2 414.4,217.2 400.0,224.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="400.0,184.0 414.4,191.2 400.0,198.4 385.6,191.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.26s" repeatCount="indefinite"/>
+    <polygon points="425.6,191.2 440.0,198.4 440.0,224.4 425.6,217.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,198.4 454.4,191.2 454.4,217.2 440.0,224.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,184.0 454.4,191.2 440.0,198.4 425.6,191.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.20s" repeatCount="indefinite"/>
+    <polygon points="465.6,163.2 480.0,170.4 480.0,224.4 465.6,217.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,170.4 494.4,163.2 494.4,217.2 480.0,224.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,156.0 494.4,163.2 480.0,170.4 465.6,163.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.14s" repeatCount="indefinite"/>
+    <polygon points="505.6,163.2 520.0,170.4 520.0,224.4 505.6,217.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,170.4 534.4,163.2 534.4,217.2 520.0,224.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,156.0 534.4,163.2 520.0,170.4 505.6,163.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.08s" repeatCount="indefinite"/>
+    <polygon points="545.6,177.2 560.0,184.4 560.0,224.4 545.6,217.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,184.4 574.4,177.2 574.4,217.2 560.0,224.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,170.0 574.4,177.2 560.0,184.4 545.6,177.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.02s" repeatCount="indefinite"/>
+    <polygon points="585.6,205.2 600.0,212.4 600.0,224.4 585.6,217.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,212.4 614.4,205.2 614.4,217.2 600.0,224.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,198.0 614.4,205.2 600.0,212.4 585.6,205.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="0.96s" repeatCount="indefinite"/>
+    <polygon points="625.6,149.2 640.0,156.4 640.0,224.4 625.6,217.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,156.4 654.4,149.2 654.4,217.2 640.0,224.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,142.0 654.4,149.2 640.0,156.4 625.6,149.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.48s" repeatCount="indefinite"/>
+    <polygon points="405.6,215.2 420.0,222.4 420.0,234.4 405.6,227.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="420.0,222.4 434.4,215.2 434.4,227.2 420.0,234.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="420.0,208.0 434.4,215.2 420.0,222.4 405.6,215.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.42s" repeatCount="indefinite"/>
+    <polygon points="445.6,187.2 460.0,194.4 460.0,234.4 445.6,227.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,194.4 474.4,187.2 474.4,227.2 460.0,234.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,180.0 474.4,187.2 460.0,194.4 445.6,187.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.36s" repeatCount="indefinite"/>
+    <polygon points="485.6,159.2 500.0,166.4 500.0,234.4 485.6,227.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,166.4 514.4,159.2 514.4,227.2 500.0,234.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,152.0 514.4,159.2 500.0,166.4 485.6,159.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.30s" repeatCount="indefinite"/>
+    <polygon points="525.6,159.2 540.0,166.4 540.0,234.4 525.6,227.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,166.4 554.4,159.2 554.4,227.2 540.0,234.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,152.0 554.4,159.2 540.0,166.4 525.6,159.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.24s" repeatCount="indefinite"/>
+    <polygon points="565.6,201.2 580.0,208.4 580.0,234.4 565.6,227.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,208.4 594.4,201.2 594.4,227.2 580.0,234.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,194.0 594.4,201.2 580.0,208.4 565.6,201.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.18s" repeatCount="indefinite"/>
+    <polygon points="605.6,173.2 620.0,180.4 620.0,234.4 605.6,227.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,180.4 634.4,173.2 634.4,227.2 620.0,234.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,166.0 634.4,173.2 620.0,180.4 605.6,173.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.12s" repeatCount="indefinite"/>
+    <polygon points="645.6,173.2 660.0,180.4 660.0,234.4 645.6,227.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,180.4 674.4,173.2 674.4,227.2 660.0,234.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,166.0 674.4,173.2 660.0,180.4 645.6,173.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.64s" repeatCount="indefinite"/>
+    <polygon points="425.6,225.2 440.0,232.4 440.0,244.4 425.6,237.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,232.4 454.4,225.2 454.4,237.2 440.0,244.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="440.0,218.0 454.4,225.2 440.0,232.4 425.6,225.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.58s" repeatCount="indefinite"/>
+    <polygon points="465.6,169.2 480.0,176.4 480.0,244.4 465.6,237.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,176.4 494.4,169.2 494.4,237.2 480.0,244.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,162.0 494.4,169.2 480.0,176.4 465.6,169.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.52s" repeatCount="indefinite"/>
+    <polygon points="505.6,169.2 520.0,176.4 520.0,244.4 505.6,237.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,176.4 534.4,169.2 534.4,237.2 520.0,244.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,162.0 534.4,169.2 520.0,176.4 505.6,169.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.46s" repeatCount="indefinite"/>
+    <polygon points="545.6,183.2 560.0,190.4 560.0,244.4 545.6,237.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,190.4 574.4,183.2 574.4,237.2 560.0,244.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,176.0 574.4,183.2 560.0,190.4 545.6,183.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.40s" repeatCount="indefinite"/>
+    <polygon points="585.6,211.2 600.0,218.4 600.0,244.4 585.6,237.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,218.4 614.4,211.2 614.4,237.2 600.0,244.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,204.0 614.4,211.2 600.0,218.4 585.6,211.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.34s" repeatCount="indefinite"/>
+    <polygon points="625.6,225.2 640.0,232.4 640.0,244.4 625.6,237.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,232.4 654.4,225.2 654.4,237.2 640.0,244.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,218.0 654.4,225.2 640.0,232.4 625.6,225.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.28s" repeatCount="indefinite"/>
+    <polygon points="665.6,225.2 680.0,232.4 680.0,244.4 665.6,237.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,232.4 694.4,225.2 694.4,237.2 680.0,244.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,218.0 694.4,225.2 680.0,232.4 665.6,225.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.80s" repeatCount="indefinite"/>
+    <polygon points="445.6,221.2 460.0,228.4 460.0,254.4 445.6,247.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,228.4 474.4,221.2 474.4,247.2 460.0,254.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="460.0,214.0 474.4,221.2 460.0,228.4 445.6,221.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.74s" repeatCount="indefinite"/>
+    <polygon points="485.6,221.2 500.0,228.4 500.0,254.4 485.6,247.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,228.4 514.4,221.2 514.4,247.2 500.0,254.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,214.0 514.4,221.2 500.0,228.4 485.6,221.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.68s" repeatCount="indefinite"/>
+    <polygon points="525.6,193.2 540.0,200.4 540.0,254.4 525.6,247.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,200.4 554.4,193.2 554.4,247.2 540.0,254.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,186.0 554.4,193.2 540.0,200.4 525.6,193.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.62s" repeatCount="indefinite"/>
+    <polygon points="565.6,235.2 580.0,242.4 580.0,254.4 565.6,247.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,242.4 594.4,235.2 594.4,247.2 580.0,254.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,228.0 594.4,235.2 580.0,242.4 565.6,235.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.56s" repeatCount="indefinite"/>
+    <polygon points="605.6,207.2 620.0,214.4 620.0,254.4 605.6,247.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,214.4 634.4,207.2 634.4,247.2 620.0,254.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,200.0 634.4,207.2 620.0,214.4 605.6,207.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.50s" repeatCount="indefinite"/>
+    <polygon points="645.6,207.2 660.0,214.4 660.0,254.4 645.6,247.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,214.4 674.4,207.2 674.4,247.2 660.0,254.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,200.0 674.4,207.2 660.0,214.4 645.6,207.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.44s" repeatCount="indefinite"/>
+    <polygon points="685.6,179.2 700.0,186.4 700.0,254.4 685.6,247.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,186.4 714.4,179.2 714.4,247.2 700.0,254.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,172.0 714.4,179.2 700.0,186.4 685.6,179.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.96s" repeatCount="indefinite"/>
+    <polygon points="465.6,245.2 480.0,252.4 480.0,264.4 465.6,257.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,252.4 494.4,245.2 494.4,257.2 480.0,264.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="480.0,238.0 494.4,245.2 480.0,252.4 465.6,245.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.90s" repeatCount="indefinite"/>
+    <polygon points="505.6,245.2 520.0,252.4 520.0,264.4 505.6,257.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,252.4 534.4,245.2 534.4,257.2 520.0,264.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,238.0 534.4,245.2 520.0,252.4 505.6,245.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.84s" repeatCount="indefinite"/>
+    <polygon points="545.6,217.2 560.0,224.4 560.0,264.4 545.6,257.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,224.4 574.4,217.2 574.4,257.2 560.0,264.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,210.0 574.4,217.2 560.0,224.4 545.6,217.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.78s" repeatCount="indefinite"/>
+    <polygon points="585.6,217.2 600.0,224.4 600.0,264.4 585.6,257.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,224.4 614.4,217.2 614.4,257.2 600.0,264.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,210.0 614.4,217.2 600.0,224.4 585.6,217.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.72s" repeatCount="indefinite"/>
+    <polygon points="625.6,231.2 640.0,238.4 640.0,264.4 625.6,257.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,238.4 654.4,231.2 654.4,257.2 640.0,264.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,224.0 654.4,231.2 640.0,238.4 625.6,231.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="1.66s" repeatCount="indefinite"/>
+    <polygon points="665.6,231.2 680.0,238.4 680.0,264.4 665.6,257.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,238.4 694.4,231.2 694.4,257.2 680.0,264.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,224.0 694.4,231.2 680.0,238.4 665.6,231.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.60s" repeatCount="indefinite"/>
+    <polygon points="705.6,203.2 720.0,210.4 720.0,264.4 705.6,257.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,210.4 734.4,203.2 734.4,257.2 720.0,264.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,196.0 734.4,203.2 720.0,210.4 705.6,203.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.12s" repeatCount="indefinite"/>
+    <polygon points="485.6,199.2 500.0,206.4 500.0,274.4 485.6,267.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,206.4 514.4,199.2 514.4,267.2 500.0,274.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="500.0,192.0 514.4,199.2 500.0,206.4 485.6,199.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.06s" repeatCount="indefinite"/>
+    <polygon points="525.6,241.2 540.0,248.4 540.0,274.4 525.6,267.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,248.4 554.4,241.2 554.4,267.2 540.0,274.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,234.0 554.4,241.2 540.0,248.4 525.6,241.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.00s" repeatCount="indefinite"/>
+    <polygon points="565.6,213.2 580.0,220.4 580.0,274.4 565.6,267.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,220.4 594.4,213.2 594.4,267.2 580.0,274.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,206.0 594.4,213.2 580.0,220.4 565.6,213.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="1.94s" repeatCount="indefinite"/>
+    <polygon points="605.6,213.2 620.0,220.4 620.0,274.4 605.6,267.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,220.4 634.4,213.2 634.4,267.2 620.0,274.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,206.0 634.4,213.2 620.0,220.4 605.6,213.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="1.88s" repeatCount="indefinite"/>
+    <polygon points="645.6,255.2 660.0,262.4 660.0,274.4 645.6,267.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,262.4 674.4,255.2 674.4,267.2 660.0,274.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,248.0 674.4,255.2 660.0,262.4 645.6,255.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="1.82s" repeatCount="indefinite"/>
+    <polygon points="685.6,227.2 700.0,234.4 700.0,274.4 685.6,267.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,234.4 714.4,227.2 714.4,267.2 700.0,274.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,220.0 714.4,227.2 700.0,234.4 685.6,227.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.76s" repeatCount="indefinite"/>
+    <polygon points="725.6,199.2 740.0,206.4 740.0,274.4 725.6,267.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,206.4 754.4,199.2 754.4,267.2 740.0,274.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,192.0 754.4,199.2 740.0,206.4 725.6,199.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.28s" repeatCount="indefinite"/>
+    <polygon points="505.6,251.2 520.0,258.4 520.0,284.4 505.6,277.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,258.4 534.4,251.2 534.4,277.2 520.0,284.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="520.0,244.0 534.4,251.2 520.0,258.4 505.6,251.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.22s" repeatCount="indefinite"/>
+    <polygon points="545.6,223.2 560.0,230.4 560.0,284.4 545.6,277.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,230.4 574.4,223.2 574.4,277.2 560.0,284.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,216.0 574.4,223.2 560.0,230.4 545.6,223.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.16s" repeatCount="indefinite"/>
+    <polygon points="585.6,223.2 600.0,230.4 600.0,284.4 585.6,277.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,230.4 614.4,223.2 614.4,277.2 600.0,284.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,216.0 614.4,223.2 600.0,230.4 585.6,223.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.10s" repeatCount="indefinite"/>
+    <polygon points="625.6,237.2 640.0,244.4 640.0,284.4 625.6,277.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,244.4 654.4,237.2 654.4,277.2 640.0,284.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,230.0 654.4,237.2 640.0,244.4 625.6,237.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.04s" repeatCount="indefinite"/>
+    <polygon points="665.6,265.2 680.0,272.4 680.0,284.4 665.6,277.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,272.4 694.4,265.2 694.4,277.2 680.0,284.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,258.0 694.4,265.2 680.0,272.4 665.6,265.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.98s" repeatCount="indefinite"/>
+    <polygon points="705.6,209.2 720.0,216.4 720.0,284.4 705.6,277.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,216.4 734.4,209.2 734.4,277.2 720.0,284.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,202.0 734.4,209.2 720.0,216.4 705.6,209.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="1.92s" repeatCount="indefinite"/>
+    <polygon points="745.6,209.2 760.0,216.4 760.0,284.4 745.6,277.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="760.0,216.4 774.4,209.2 774.4,277.2 760.0,284.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="760.0,202.0 774.4,209.2 760.0,216.4 745.6,209.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.44s" repeatCount="indefinite"/>
+    <polygon points="525.6,275.2 540.0,282.4 540.0,294.4 525.6,287.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,282.4 554.4,275.2 554.4,287.2 540.0,294.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="540.0,268.0 554.4,275.2 540.0,282.4 525.6,275.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.38s" repeatCount="indefinite"/>
+    <polygon points="565.6,247.2 580.0,254.4 580.0,294.4 565.6,287.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,254.4 594.4,247.2 594.4,287.2 580.0,294.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,240.0 594.4,247.2 580.0,254.4 565.6,247.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.32s" repeatCount="indefinite"/>
+    <polygon points="605.6,247.2 620.0,254.4 620.0,294.4 605.6,287.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,254.4 634.4,247.2 634.4,287.2 620.0,294.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,240.0 634.4,247.2 620.0,254.4 605.6,247.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.26s" repeatCount="indefinite"/>
+    <polygon points="645.6,219.2 660.0,226.4 660.0,294.4 645.6,287.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,226.4 674.4,219.2 674.4,287.2 660.0,294.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,212.0 674.4,219.2 660.0,226.4 645.6,219.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.20s" repeatCount="indefinite"/>
+    <polygon points="685.6,261.2 700.0,268.4 700.0,294.4 685.6,287.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,268.4 714.4,261.2 714.4,287.2 700.0,294.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,254.0 714.4,261.2 700.0,268.4 685.6,261.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.14s" repeatCount="indefinite"/>
+    <polygon points="725.6,261.2 740.0,268.4 740.0,294.4 725.6,287.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,268.4 754.4,261.2 754.4,287.2 740.0,294.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,254.0 754.4,261.2 740.0,268.4 725.6,261.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.08s" repeatCount="indefinite"/>
+    <polygon points="765.6,233.2 780.0,240.4 780.0,294.4 765.6,287.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="780.0,240.4 794.4,233.2 794.4,287.2 780.0,294.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="780.0,226.0 794.4,233.2 780.0,240.4 765.6,233.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.60s" repeatCount="indefinite"/>
+    <polygon points="545.6,229.2 560.0,236.4 560.0,304.4 545.6,297.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,236.4 574.4,229.2 574.4,297.2 560.0,304.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="560.0,222.0 574.4,229.2 560.0,236.4 545.6,229.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.54s" repeatCount="indefinite"/>
+    <polygon points="585.6,229.2 600.0,236.4 600.0,304.4 585.6,297.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,236.4 614.4,229.2 614.4,297.2 600.0,304.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,222.0 614.4,229.2 600.0,236.4 585.6,229.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.48s" repeatCount="indefinite"/>
+    <polygon points="625.6,243.2 640.0,250.4 640.0,304.4 625.6,297.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,250.4 654.4,243.2 654.4,297.2 640.0,304.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,236.0 654.4,243.2 640.0,250.4 625.6,243.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.42s" repeatCount="indefinite"/>
+    <polygon points="665.6,271.2 680.0,278.4 680.0,304.4 665.6,297.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,278.4 694.4,271.2 694.4,297.2 680.0,304.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,264.0 694.4,271.2 680.0,278.4 665.6,271.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.36s" repeatCount="indefinite"/>
+    <polygon points="705.6,285.2 720.0,292.4 720.0,304.4 705.6,297.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,292.4 734.4,285.2 734.4,297.2 720.0,304.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,278.0 734.4,285.2 720.0,292.4 705.6,285.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.30s" repeatCount="indefinite"/>
+    <polygon points="745.6,285.2 760.0,292.4 760.0,304.4 745.6,297.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="760.0,292.4 774.4,285.2 774.4,297.2 760.0,304.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="760.0,278.0 774.4,285.2 760.0,292.4 745.6,285.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="2.76s" repeatCount="indefinite"/>
+    <polygon points="565.6,253.2 580.0,260.4 580.0,314.4 565.6,307.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,260.4 594.4,253.2 594.4,307.2 580.0,314.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="580.0,246.0 594.4,253.2 580.0,260.4 565.6,253.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.70s" repeatCount="indefinite"/>
+    <polygon points="605.6,295.2 620.0,302.4 620.0,314.4 605.6,307.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,302.4 634.4,295.2 634.4,307.2 620.0,314.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,288.0 634.4,295.2 620.0,302.4 605.6,295.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.64s" repeatCount="indefinite"/>
+    <polygon points="645.6,267.2 660.0,274.4 660.0,314.4 645.6,307.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,274.4 674.4,267.2 674.4,307.2 660.0,314.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,260.0 674.4,267.2 660.0,274.4 645.6,267.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.58s" repeatCount="indefinite"/>
+    <polygon points="685.6,239.2 700.0,246.4 700.0,314.4 685.6,307.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,246.4 714.4,239.2 714.4,307.2 700.0,314.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,232.0 714.4,239.2 700.0,246.4 685.6,239.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="2.52s" repeatCount="indefinite"/>
+    <polygon points="725.6,239.2 740.0,246.4 740.0,314.4 725.6,307.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,246.4 754.4,239.2 754.4,307.2 740.0,314.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="740.0,232.0 754.4,239.2 740.0,246.4 725.6,239.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10.0; 0,0" dur="3.4s" begin="2.92s" repeatCount="indefinite"/>
+    <polygon points="585.6,305.2 600.0,312.4 600.0,324.4 585.6,317.2" fill="#0A1C42" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,312.4 614.4,305.2 614.4,317.2 600.0,324.4" fill="#06112B" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="600.0,298.0 614.4,305.2 600.0,312.4 585.6,305.2" fill="#0F2A5E" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.86s" repeatCount="indefinite"/>
+    <polygon points="625.6,277.2 640.0,284.4 640.0,324.4 625.6,317.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,284.4 654.4,277.2 654.4,317.2 640.0,324.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,270.0 654.4,277.2 640.0,284.4 625.6,277.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-19.0; 0,0" dur="3.4s" begin="2.80s" repeatCount="indefinite"/>
+    <polygon points="665.6,277.2 680.0,284.4 680.0,324.4 665.6,317.2" fill="#0369A1" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,284.4 694.4,277.2 694.4,317.2 680.0,324.4" fill="#0C4A6E" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,270.0 694.4,277.2 680.0,284.4 665.6,277.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.74s" repeatCount="indefinite"/>
+    <polygon points="705.6,291.2 720.0,298.4 720.0,324.4 705.6,317.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,298.4 734.4,291.2 734.4,317.2 720.0,324.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="720.0,284.0 734.4,291.2 720.0,298.4 705.6,291.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="3.08s" repeatCount="indefinite"/>
+    <polygon points="605.6,259.2 620.0,266.4 620.0,334.4 605.6,327.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,266.4 634.4,259.2 634.4,327.2 620.0,334.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="620.0,252.0 634.4,259.2 620.0,266.4 605.6,259.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="3.02s" repeatCount="indefinite"/>
+    <polygon points="645.6,301.2 660.0,308.4 660.0,334.4 645.6,327.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,308.4 674.4,301.2 674.4,327.2 660.0,334.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,294.0 674.4,301.2 660.0,308.4 645.6,301.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-14.5; 0,0" dur="3.4s" begin="2.96s" repeatCount="indefinite"/>
+    <polygon points="685.6,301.2 700.0,308.4 700.0,334.4 685.6,327.2" fill="#1E40AF" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,308.4 714.4,301.2 714.4,327.2 700.0,334.4" fill="#172554" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="700.0,294.0 714.4,301.2 700.0,308.4 685.6,301.2" fill="#1D4ED8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="0.04s" repeatCount="indefinite"/>
+    <polygon points="625.6,283.2 640.0,290.4 640.0,344.4 625.6,337.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,290.4 654.4,283.2 654.4,337.2 640.0,344.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="640.0,276.0 654.4,283.2 640.0,290.4 625.6,283.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-23.5; 0,0" dur="3.4s" begin="3.18s" repeatCount="indefinite"/>
+    <polygon points="665.6,283.2 680.0,290.4 680.0,344.4 665.6,337.2" fill="#0284C7" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,290.4 694.4,283.2 694.4,337.2 680.0,344.4" fill="#075985" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="680.0,276.0 694.4,283.2 680.0,290.4 665.6,283.2" fill="#38BDF8" stroke="#020611" stroke-width="0.6"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-28.0; 0,0" dur="3.4s" begin="0.20s" repeatCount="indefinite"/>
+    <polygon points="645.6,279.2 660.0,286.4 660.0,354.4 645.6,347.2" fill="#06B6D4" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,286.4 674.4,279.2 674.4,347.2 660.0,354.4" fill="#0E7490" stroke="#020611" stroke-width="0.6"/>
+    <polygon points="660.0,272.0 674.4,279.2 660.0,286.4 645.6,279.2" fill="#00F0FF" stroke="#020611" stroke-width="0.6"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(36, 376)">
+    <text x="0" y="12" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11">INTENSITY:</text>
+    <rect x="82" y="2" width="14" height="12" rx="2" fill="#0F2A5E"/>
+    <rect x="102" y="2" width="14" height="12" rx="2" fill="#1D4ED8"/>
+    <rect x="122" y="2" width="14" height="12" rx="2" fill="#0284C7"/>
+    <rect x="142" y="2" width="14" height="12" rx="2" fill="#38BDF8"/>
+    <rect x="162" y="2" width="14" height="12" rx="2" fill="#00F0FF"/>
+  </g>
+  <text x="1164" y="388" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="11">
+    3D ISOMETRIC WAVE SIMULATION • GITHUB-SAFE SMIL ANIMATION
+  </text>
+</svg>

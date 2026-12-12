@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Animated section divider">
+  <defs>
+    <linearGradient id="pulseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030712" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E6BFF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#1E6BFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseDot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="40" y1="22" x2="1160" y2="22" stroke="url(#pulseLine)" stroke-width="1.5"/>
+
+  <!-- Animated energy packet -->
+  <rect x="-120" y="20.5" width="120" height="3" rx="1.5" fill="url(#pulseDot)">
+    <animate attributeName="x" values="-120;1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Diamond Node -->
+  <g transform="translate(600, 22)">
+    <polygon points="0,-10 10,0 0,10 -10,0" fill="#071026" stroke="#00F0FF" stroke-width="1.8"/>
+    <circle r="3.5" fill="#00F0FF">
+      <animate attributeName="r" values="2.5;4.5;2.5" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Side Nodes -->
+  <circle cx="300" cy="22" r="3" fill="#1E6BFF"/>
+  <circle cx="900" cy="22" r="3" fill="#1E6BFF"/>
+</svg>

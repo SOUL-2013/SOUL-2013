@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Developer Philosophy Illustration">
+  <defs>
+    <linearGradient id="philBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#091635"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="328" rx="16" fill="url(#philBg)" stroke="#1E40AF" stroke-width="1.5"/>
+  <text x="600" y="46" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" letter-spacing="1.6">
+    ENGINEERING PHILOSOPHY // CORE PRINCIPLES
+  </text>
+
+  <!-- Connecting Flow Line -->
+  <line x1="150" y1="175" x2="1050" y2="175" stroke="#1E6BFF" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="150" cy="175" r="5" fill="#00F0FF">
+    <animate attributeName="cx" values="150;1050;150" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(56, 86)">
+    <rect x="0" y="0" width="250" height="205" rx="12" fill="#0A1736" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">01 // CURIOSITY FIRST</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Question &amp; Explore</text>
+    <text x="20" y="96" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Every complex system begins</text>
+    <text x="20" y="116" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">with a simple question and</text>
+    <text x="20" y="136" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">willingness to experiment.</text>
+    <rect x="20" y="168" width="90" height="4" rx="2" fill="#00F0FF"/>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(334, 86)">
+    <rect x="0" y="0" width="250" height="205" rx="12" fill="#0A1736" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">02 // CLEAN DESIGN</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Build with Clarity</text>
+    <text x="20" y="96" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Readable code and intuitive</text>
+    <text x="20" y="116" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">interfaces turn ideas into</text>
+    <text x="20" y="136" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">usable experiences.</text>
+    <rect x="20" y="168" width="90" height="4" rx="2" fill="#38BDF8"/>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(612, 86)">
+    <rect x="0" y="0" width="250" height="205" rx="12" fill="#0A1736" stroke="#60A5FA" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">03 // ITERATIVE GROWTH</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Learn in Public</text>
+    <text x="20" y="96" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Progress comes from small,</text>
+    <text x="20" y="116" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">consistent iterations and</text>
+    <text x="20" y="136" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">honest self-improvement.</text>
+    <rect x="20" y="168" width="90" height="4" rx="2" fill="#60A5FA"/>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(890, 86)">
+    <rect x="0" y="0" width="250" height="205" rx="12" fill="#0A1736" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="20" y="34" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">04 // ECOSYSTEM MINDSET</text>
+    <text x="20" y="64" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">Connect Everything</text>
+    <text x="20" y="96" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">Tools, AI, web, and worlds</text>
+    <text x="20" y="116" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">work best when designed as</text>
+    <text x="20" y="136" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="13">one cohesive ecosystem.</text>
+    <rect x="20" y="168" width="90" height="4" rx="2" fill="#00F0FF"/>
+  </g>
+</svg>

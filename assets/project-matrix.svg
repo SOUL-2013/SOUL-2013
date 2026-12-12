@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="SOUL Project Universe Matrix">
+  <defs>
+    <linearGradient id="matBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#091635"/>
+    </linearGradient>
+    <pattern id="matGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E3A8A" stroke-width="0.5" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="568" rx="16" fill="url(#matBg)" stroke="#1E40AF" stroke-width="1.5"/>
+  <rect x="6" y="6" width="1188" height="568" rx="16" fill="url(#matGrid)"/>
+
+  <text x="600" y="44" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="15" font-weight="700" letter-spacing="1.6">
+    SOUL PROJECT UNIVERSE MATRIX // 10 ACTIVE CONCEPTS
+  </text>
+
+  <g transform="translate(32, 74)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#00F0FF"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">01</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL AI</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Concept &amp; Architecture</text>
+    <circle cx="526" cy="42" r="4.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(612, 74)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#38BDF8"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">02</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL Search</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Concept &amp; UI Exploration</text>
+    <circle cx="526" cy="42" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(32, 174)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#60A5FA"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#60A5FA" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">03</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL ID</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: System Design</text>
+    <circle cx="526" cy="42" r="4.5" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(612, 174)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#00F0FF"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">04</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL Learn</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Concept &amp; Curriculum</text>
+    <circle cx="526" cy="42" r="4.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(32, 274)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#38BDF8"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">05</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL Music</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Concept &amp; Web UI Study</text>
+    <circle cx="526" cy="42" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(612, 274)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#60A5FA"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#60A5FA" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">06</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOULVERSE</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Vision &amp; Worldbuilding</text>
+    <circle cx="526" cy="42" r="4.5" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(32, 374)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#00F0FF"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">07</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL CYBERGUARD</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Concept &amp; Security</text>
+    <circle cx="526" cy="42" r="4.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(612, 374)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#38BDF8"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">08</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">XERQON</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Experimental Concept</text>
+    <circle cx="526" cy="42" r="4.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(32, 474)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#60A5FA"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#60A5FA" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">09</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL Openworld</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Game Design Concept</text>
+    <circle cx="526" cy="42" r="4.5" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g transform="translate(612, 474)">
+    <rect x="0" y="0" width="556" height="84" rx="12" fill="#081430" stroke="#1E40AF" stroke-width="1.2"/>
+    <rect x="0" y="14" width="4" height="56" rx="2" fill="#00F0FF"/>
+    <circle cx="32" cy="42" r="16" fill="#0C1E46" stroke="#00F0FF" stroke-width="1.3"/>
+    <text x="32" y="46.5" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">10</text>
+    <text x="64" y="34" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700">SOUL FARM</text>
+    <text x="64" y="57" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="12">STAGE: Simulation Concept</text>
+    <circle cx="526" cy="42" r="4.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

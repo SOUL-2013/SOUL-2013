@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="SOUL Technology Ecosystem Architecture">
+  <defs>
+    <linearGradient id="ecoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#081533"/>
+    </linearGradient>
+    <radialGradient id="ecoCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.4"/>
+      <stop offset="60%" stop-color="#1E6BFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ecoGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E3A8A" stroke-width="0.5" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="528" rx="16" fill="url(#ecoBg)" stroke="#1E40AF" stroke-width="1.5"/>
+  <rect x="6" y="6" width="1188" height="528" rx="16" fill="url(#ecoGrid)"/>
+  <circle cx="600" cy="270" r="240" fill="url(#ecoCore)"/>
+
+  <!-- Title -->
+  <text x="600" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="16" font-weight="700" letter-spacing="1.8">
+    SOUL ECOSYSTEM // SOUMADIP ORBIT UNIVERSAL LABS
+  </text>
+
+  <!-- Orbit Guide Ring -->
+  <ellipse cx="600" cy="270" rx="410" ry="175" fill="none" stroke="#1E6BFF" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="10 8"/>
+
+  <!-- Spokes -->
+  <line x1="600" y1="270" x2="600.0" y2="95.0" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="841.0" y2="128.4" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="989.9" y2="215.9" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="989.9" y2="324.1" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="841.0" y2="411.6" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="600.0" y2="445.0" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="359.0" y2="411.6" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="210.1" y2="324.1" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="210.1" y2="215.9" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+  <line x1="600" y1="270" x2="359.0" y2="128.4" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 5"/>
+
+  <!-- Central Hub -->
+  <g transform="translate(600, 270)">
+    <circle r="76" fill="#07122B" stroke="#00F0FF" stroke-width="2"/>
+    <circle r="64" fill="none" stroke="#1E6BFF" stroke-width="1.2" stroke-dasharray="12 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="-4" text-anchor="middle" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="22" font-weight="800" letter-spacing="3">SOUL</text>
+    <text x="0" y="18" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', sans-serif" font-size="10.5">ORBIT LABS</text>
+  </g>
+
+  <!-- Project Nodes -->
+  <g transform="translate(600.0, 95.0)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#00F0FF" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL AI</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Intelligence Core</text>
+  </g>
+  <g transform="translate(841.0, 128.4)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#38BDF8" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL Search</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Discovery Engine</text>
+  </g>
+  <g transform="translate(989.9, 215.9)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#60A5FA" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL ID</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Unified Identity</text>
+  </g>
+  <g transform="translate(989.9, 324.1)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#00F0FF" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL Learn</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Knowledge Hub</text>
+  </g>
+  <g transform="translate(841.0, 411.6)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#38BDF8" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL Music</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Audio Experience</text>
+  </g>
+  <g transform="translate(600.0, 445.0)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#60A5FA" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOULVERSE</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Virtual Universe</text>
+  </g>
+  <g transform="translate(359.0, 411.6)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#00F0FF" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL CYBERGUARD</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Security Shield</text>
+  </g>
+  <g transform="translate(210.1, 324.1)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#38BDF8" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">XERQON</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Next-Gen Engine</text>
+  </g>
+  <g transform="translate(210.1, 215.9)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#60A5FA" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL Openworld</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Interactive World</text>
+  </g>
+  <g transform="translate(359.0, 128.4)">
+    <rect x="-86" y="-26" width="172" height="52" rx="10" fill="#091736" stroke="#00F0FF" stroke-width="1.4"/>
+    <circle cx="-68" cy="0" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="6" y="-3" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700">SOUL FARM</text>
+    <text x="6" y="14" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="10.5">Simulation Lab</text>
+  </g>
+</svg>

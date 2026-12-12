@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="SOUL-2013 Identity Ribbon">
+  <defs>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050C1F"/>
+      <stop offset="50%" stop-color="#0A1B42"/>
+      <stop offset="100%" stop-color="#050C1F"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="10" width="1120" height="44" rx="22" fill="url(#ribbonGrad)" stroke="#1E6BFF" stroke-width="1.2"/>
+  <circle cx="72" cy="32" r="5" fill="#00F0FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1128" cy="32" r="5" fill="#00F0FF">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="37" text-anchor="middle" fill="#E0F2FE" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="2">
+    YOUNG DEVELOPER  •  WEB CREATOR  •  FUTURE TECH INNOVATOR  •  SOUL ECOSYSTEM
+  </text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="SOUL-2013 Live GitHub Telemetry">
+  <defs>
+    <linearGradient id="telBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="100%" stop-color="#081533"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="214" rx="16" fill="url(#telBg)" stroke="#1E40AF" stroke-width="1.5"/>
+
+  <text x="34" y="46" fill="#00F0FF" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" letter-spacing="1.4">
+    GITHUB TELEMETRY // @SOUL-2013
+  </text>
+  <text x="1166" y="46" text-anchor="end" fill="#7DD3FC" font-family="'JetBrains Mono', monospace" font-size="12">
+    STATUS: RUN ACTION TO SYNC
+  </text>
+
+  <g transform="translate(34, 78)">
+    <rect x="0" y="0" width="268" height="122" rx="12" fill="#081430" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="24" cy="24" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="28.5" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1">TOTAL STARS</text>
+    <text x="134" y="82" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">SYNC</text>
+    <rect x="24" y="102" width="220" height="4" rx="2" fill="#0F234A"/>
+    <rect x="24" y="102" width="90" height="4" rx="2" fill="#00F0FF">
+      <animate attributeName="x" values="24;154;24" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(322, 78)">
+    <rect x="0" y="0" width="268" height="122" rx="12" fill="#081430" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="24" cy="24" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="28.5" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1">PUBLIC REPOS</text>
+    <text x="134" y="82" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">SYNC</text>
+    <rect x="24" y="102" width="220" height="4" rx="2" fill="#0F234A"/>
+    <rect x="24" y="102" width="90" height="4" rx="2" fill="#38BDF8">
+      <animate attributeName="x" values="24;154;24" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(610, 78)">
+    <rect x="0" y="0" width="268" height="122" rx="12" fill="#081430" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="24" cy="24" r="4" fill="#60A5FA">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="28.5" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1">FOLLOWERS</text>
+    <text x="134" y="82" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">SYNC</text>
+    <rect x="24" y="102" width="220" height="4" rx="2" fill="#0F234A"/>
+    <rect x="24" y="102" width="90" height="4" rx="2" fill="#60A5FA">
+      <animate attributeName="x" values="24;154;24" dur="4.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g transform="translate(898, 78)">
+    <rect x="0" y="0" width="268" height="122" rx="12" fill="#081430" stroke="#00F0FF" stroke-opacity="0.7" stroke-width="1.3"/>
+    <circle cx="24" cy="24" r="4" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="38" y="28.5" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1">TOTAL FORKS</text>
+    <text x="134" y="82" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="800">SYNC</text>
+    <rect x="24" y="102" width="220" height="4" rx="2" fill="#0F234A"/>
+    <rect x="24" y="102" width="90" height="4" rx="2" fill="#00F0FF">
+      <animate attributeName="x" values="24;154;24" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
